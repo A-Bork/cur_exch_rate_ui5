@@ -1,0 +1,28 @@
+{
+  "generationParameters": {
+    "generationDate": "Tue Feb 17 2026 02:39:54 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP Cloud)",
+    "metadataFilename": "",
+    "serviceUrl": "https://7a456f9d-5fc0-4e0c-b7a7-81e65d431356.abap.us10.hana.ondemand.com/sap/opu/odata4/sap/zsb_cur_exch_rate/srvd/sap/zsd_cur_exch_rate/0001/",
+    "appName": "project_cur_exch_rate",
+    "appTitle": "Currency Exchange Rate",
+    "appDescription": "An SAP Fiori application - Currency Exchange Rate",
+    "appNamespace": "com.demo.cur_exch_rate",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.142.5",
+    "enableEslint": false,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.20.2",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "currencyExchangeRates"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```"
+  }
+}
